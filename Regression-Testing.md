@@ -1,7 +1,7 @@
 Small app to run two versions of avocado against the specs repo, and report any folders with different results.
 
 ## package.json
-```
+```json
 {
   "type": "module",
   "dependencies": {
@@ -15,7 +15,7 @@ Small app to run two versions of avocado against the specs repo, and report any 
 
 ## test.js
 
-```
+```js
 import avocado from "@azure/avocado";
 import assert from "assert";
 import avocadoPrivate from "avocado-private";
