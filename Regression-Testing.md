@@ -1,4 +1,6 @@
-# package.json
+Small app to run two versions of avocado against the specs repo, and report any folders with different results.
+
+## package.json
 ```
 {
   "type": "module",
@@ -11,7 +13,7 @@
 }
 ```
 
-# test.js
+## test.js
 
 ```
 import avocado from "@azure/avocado";
@@ -26,6 +28,7 @@ const dirs = globSync(`${rootDir}/**/data-plane`).sort();
 
 console.log(dirs);
 
+// TODO: Use worker_threads for multi-core perf improvement
 const limit = pLimit(16);
 
 await limit.map(dirs, async (dir) => {
